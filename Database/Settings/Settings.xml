@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Settings>
+    <ShiftStartTime>09:30</ShiftStartTime>
+    <ShiftEndTime>18:30</ShiftEndTime>
+    <LateGraceMinutes>15</LateGraceMinutes>
+    <ContinuousWorkReminderMinutes>60</ContinuousWorkReminderMinutes>
+    <SuggestedBreakMinutes>5</SuggestedBreakMinutes>
+    <MonitoringRetentionDays>30</MonitoringRetentionDays>
+    <RequireWebcamConsent>true</RequireWebcamConsent>
+    <ShowVisibleCameraIndicator>true</ShowVisibleCameraIndicator>
+    <RequireFaceRecognitionConsent>true</RequireFaceRecognitionConsent>
+    <AllowEmployeeAttendanceCorrections>true</AllowEmployeeAttendanceCorrections>
+    <UpdatedAt>2026-12-16T16:42:24.795Z</UpdatedAt>
+</Settings>

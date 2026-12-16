@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmployeesIndex>
+    <UpdatedAt>2026-12-16T16:42:26.232Z</UpdatedAt>
+    <TotalCount>1</TotalCount>
+    <Employees>
+        <EmployeeSummary>
+            <EmployeeId>EMP001</EmployeeId>
+            <UserId>USR005</UserId>
+            <Name>Rahul Sharma</Name>
+            <Email>rahul@example.com</Email>
+            <Phone>9999999999</Phone>
+            <Department>IT</Department>
+            <Designation>Software Developer</Designation>
+            <ManagerId>MGR001</ManagerId>
+            <Role>Employee</Role>
+            <JoiningDate>2026-12-16</JoiningDate>
+            <Status>Active</Status>
+            <FilePath>Employees/EMP001.xml</FilePath>
+        </EmployeeSummary>
+    </Employees>
+</EmployeesIndex>

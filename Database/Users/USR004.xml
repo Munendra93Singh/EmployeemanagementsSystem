@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<User>
+    <UserId>USR004</UserId>
+    <Username>manager.hr</Username>
+    <Name>Sneha Kapoor</Name>
+    <Email>manager.hr@ems.local</Email>
+    <PasswordHash>$2b$10$iQSk9xx6RFhqeQXGVwrzrOXURrdmSsu1tByZ7GCFTiLvxguTW.78a</PasswordHash>
+    <Role>Manager</Role>
+    <EmployeeId></EmployeeId>
+    <ManagerId>MGR002</ManagerId>
+    <Status>Active</Status>
+    <EncryptedBiometricTemplate></EncryptedBiometricTemplate>
+    <CreatedAt>2026-12-16T16:42:25.874Z</CreatedAt>
+    <UpdatedAt>2026-12-16T16:42:25.874Z</UpdatedAt>
+    <LastLoginAt></LastLoginAt>
+</User>

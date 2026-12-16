@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Manager>
+    <ManagerId>MGR001</ManagerId>
+    <UserId>USR003</UserId>
+    <EmployeeId></EmployeeId>
+    <Name>Rohan Kulkarni</Name>
+    <Email>manager.it@ems.local</Email>
+    <Phone>9876543210</Phone>
+    <Department>IT</Department>
+    <Designation>Engineering Manager</Designation>
+    <Status>Active</Status>
+    <AssignedEmployeeIds></AssignedEmployeeIds>
+    <CreatedAt>2026-12-16T16:42:25.615Z</CreatedAt>
+    <UpdatedAt>2026-12-16T16:42:25.615Z</UpdatedAt>
+</Manager>

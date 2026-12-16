@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<User>
+    <UserId>USR003</UserId>
+    <Username>manager.it</Username>
+    <Name>Rohan Kulkarni</Name>
+    <Email>manager.it@ems.local</Email>
+    <PasswordHash>$2b$10$vRddW/cRlqkhcDEy72XuH.IA/wQrBJI01hHxsKFO4K6W5MQ1OmmY.</PasswordHash>
+    <Role>Manager</Role>
+    <EmployeeId></EmployeeId>
+    <ManagerId>MGR001</ManagerId>
+    <Status>Active</Status>
+    <EncryptedBiometricTemplate></EncryptedBiometricTemplate>
+    <CreatedAt>2026-12-16T16:42:25.533Z</CreatedAt>
+    <UpdatedAt>2026-12-16T16:42:25.533Z</UpdatedAt>
+    <LastLoginAt></LastLoginAt>
+</User>

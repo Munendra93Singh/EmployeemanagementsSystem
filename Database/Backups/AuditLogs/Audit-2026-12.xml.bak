@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuditLogs>
+    <Month>2026-12</Month>
+    <UpdatedAt>2026-12-16T16:42:26.518Z</UpdatedAt>
+    <AuditEntry>
+        <AuditId>AUD0001</AuditId>
+        <Timestamp>2026-12-16T16:42:25.024Z</Timestamp>
+        <ActorUserId>USR001</ActorUserId>
+        <ActorRole>SuperAdmin</ActorRole>
+        <Action>USER_CREATED</Action>
+        <TargetType>User</TargetType>
+        <TargetId>USR001</TargetId>
+        <Details>Role=SuperAdmin, Email=superadmin@ems.local</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0002</AuditId>
+        <Timestamp>2026-12-16T16:42:25.260Z</Timestamp>
+        <ActorUserId>USR002</ActorUserId>
+        <ActorRole>Admin</ActorRole>
+        <Action>USER_CREATED</Action>
+        <TargetType>User</TargetType>
+        <TargetId>USR002</TargetId>
+        <Details>Role=Admin, Email=admin@ems.local</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0003</AuditId>
+        <Timestamp>2026-12-16T16:42:25.550Z</Timestamp>
+        <ActorUserId>USR003</ActorUserId>
+        <ActorRole>Manager</ActorRole>
+        <Action>USER_CREATED</Action>
+        <TargetType>User</TargetType>
+        <TargetId>USR003</TargetId>
+        <Details>Role=Manager, Email=manager.it@ems.local</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0004</AuditId>
+        <Timestamp>2026-12-16T16:42:25.626Z</Timestamp>
+        <ActorUserId>SYSTEM</ActorUserId>
+        <ActorRole>System</ActorRole>
+        <Action>MANAGER_CREATED</Action>
+        <TargetType>Manager</TargetType>
+        <TargetId>MGR001</TargetId>
+        <Details>Rohan Kulkarni (IT)</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0005</AuditId>
+        <Timestamp>2026-12-16T16:42:25.893Z</Timestamp>
+        <ActorUserId>USR004</ActorUserId>
+        <ActorRole>Manager</ActorRole>
+        <Action>USER_CREATED</Action>
+        <TargetType>User</TargetType>
+        <TargetId>USR004</TargetId>
+        <Details>Role=Manager, Email=manager.hr@ems.local</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0006</AuditId>
+        <Timestamp>2026-12-16T16:42:25.942Z</Timestamp>
+        <ActorUserId>SYSTEM</ActorUserId>
+        <ActorRole>System</ActorRole>
+        <Action>MANAGER_CREATED</Action>
+        <TargetType>Manager</TargetType>
+        <TargetId>MGR002</TargetId>
+        <Details>Sneha Kapoor (HR)</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0007</AuditId>
+        <Timestamp>2026-12-16T16:42:26.208Z</Timestamp>
+        <ActorUserId>USR005</ActorUserId>
+        <ActorRole>Employee</ActorRole>
+        <Action>USER_CREATED</Action>
+        <TargetType>User</TargetType>
+        <TargetId>USR005</TargetId>
+        <Details>Role=Employee, Email=rahul@example.com</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0008</AuditId>
+        <Timestamp>2026-12-16T16:42:26.261Z</Timestamp>
+        <ActorUserId>SYSTEM</ActorUserId>
+        <ActorRole>System</ActorRole>
+        <Action>EMPLOYEE_CREATED</Action>
+        <TargetType>Employee</TargetType>
+        <TargetId>EMP001</TargetId>
+        <Details>Name=Rahul Sharma, Dept=IT, ManagerId=MGR001</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+    <AuditEntry>
+        <AuditId>AUD0009</AuditId>
+        <Timestamp>2026-12-16T16:42:26.518Z</Timestamp>
+        <ActorUserId>USR006</ActorUserId>
+        <ActorRole>Employee</ActorRole>
+        <Action>USER_CREATED</Action>
+        <TargetType>User</TargetType>
+        <TargetId>USR006</TargetId>
+        <Details>Role=Employee, Email=priya@example.com</Details>
+        <IpAddress></IpAddress>
+    </AuditEntry>
+</AuditLogs>

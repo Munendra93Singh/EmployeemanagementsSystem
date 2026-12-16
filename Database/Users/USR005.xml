@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<User>
+    <UserId>USR005</UserId>
+    <Username>rahul</Username>
+    <Name>Rahul Sharma</Name>
+    <Email>rahul@example.com</Email>
+    <PasswordHash>$2b$10$dsmfGe9ZrzlZ.qxYCNxf3uXX4APTqqF3SPwJN97Bg1YGCNYhd8.ua</PasswordHash>
+    <Role>Employee</Role>
+    <EmployeeId>EMP001</EmployeeId>
+    <ManagerId>MGR001</ManagerId>
+    <Status>Active</Status>
+    <EncryptedBiometricTemplate></EncryptedBiometricTemplate>
+    <CreatedAt>2026-12-16T16:42:26.191Z</CreatedAt>
+    <UpdatedAt>2026-12-16T16:42:26.191Z</UpdatedAt>
+    <LastLoginAt></LastLoginAt>
+</User>

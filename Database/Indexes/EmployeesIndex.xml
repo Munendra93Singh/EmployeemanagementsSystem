@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmployeesIndex>
+    <UpdatedAt>2026-12-16T16:42:26.546Z</UpdatedAt>
+    <TotalCount>2</TotalCount>
+    <Employees>
+        <EmployeeSummary>
+            <EmployeeId>EMP001</EmployeeId>
+            <UserId>USR005</UserId>
+            <Name>Rahul Sharma</Name>
+            <Email>rahul@example.com</Email>
+            <Phone>9999999999</Phone>
+            <Department>IT</Department>
+            <Designation>Software Developer</Designation>
+            <ManagerId>MGR001</ManagerId>
+            <Role>Employee</Role>
+            <JoiningDate>2026-12-16</JoiningDate>
+            <Status>Active</Status>
+            <FilePath>Employees/EMP001.xml</FilePath>
+        </EmployeeSummary>
+        <EmployeeSummary>
+            <EmployeeId>EMP002</EmployeeId>
+            <UserId>USR006</UserId>
+            <Name>Priya Nair</Name>
+            <Email>priya@example.com</Email>
+            <Phone>9888888888</Phone>
+            <Department>HR</Department>
+            <Designation>People Partner</Designation>
+            <ManagerId>MGR002</ManagerId>
+            <Role>Employee</Role>
+            <JoiningDate>2026-12-16</JoiningDate>
+            <Status>Active</Status>
+            <FilePath>Employees/EMP002.xml</FilePath>
+        </EmployeeSummary>
+    </Employees>
+</EmployeesIndex>

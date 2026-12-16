@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Counters>
+    <Counter>
+        <Prefix>USR</Prefix>
+        <LastNumber>6</LastNumber>
+        <UpdatedAt>2026-12-16T16:42:26.306Z</UpdatedAt>
+    </Counter>
+    <Counter>
+        <Prefix>AUD</Prefix>
+        <LastNumber>10</LastNumber>
+        <UpdatedAt>2026-12-16T16:42:26.579Z</UpdatedAt>
+    </Counter>
+    <Counter>
+        <Prefix>MGR</Prefix>
+        <LastNumber>2</LastNumber>
+        <UpdatedAt>2026-12-16T16:42:25.657Z</UpdatedAt>
+    </Counter>
+    <Counter>
+        <Prefix>EMP</Prefix>
+        <LastNumber>2</LastNumber>
+        <UpdatedAt>2026-12-16T16:42:26.295Z</UpdatedAt>
+    </Counter>
+</Counters>

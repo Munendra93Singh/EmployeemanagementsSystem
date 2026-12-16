@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UsersIndex>
+    <UpdatedAt>2026-12-16T16:42:26.504Z</UpdatedAt>
+    <TotalCount>6</TotalCount>
+    <Users>
+        <UserSummary>
+            <UserId>USR001</UserId>
+            <Username>superadmin</Username>
+            <Name>Vikram Mehta</Name>
+            <Email>superadmin@ems.local</Email>
+            <Role>SuperAdmin</Role>
+            <EmployeeId></EmployeeId>
+            <ManagerId></ManagerId>
+            <Status>Active</Status>
+            <FilePath>Users/USR001.xml</FilePath>
+        </UserSummary>
+        <UserSummary>
+            <UserId>USR002</UserId>
+            <Username>admin</Username>
+            <Name>Ananya Verma</Name>
+            <Email>admin@ems.local</Email>
+            <Role>Admin</Role>
+            <EmployeeId></EmployeeId>
+            <ManagerId></ManagerId>
+            <Status>Active</Status>
+            <FilePath>Users/USR002.xml</FilePath>
+        </UserSummary>
+        <UserSummary>
+            <UserId>USR003</UserId>
+            <Username>manager.it</Username>
+            <Name>Rohan Kulkarni</Name>
+            <Email>manager.it@ems.local</Email>
+            <Role>Manager</Role>
+            <EmployeeId></EmployeeId>
+            <ManagerId>MGR001</ManagerId>
+            <Status>Active</Status>
+            <FilePath>Users/USR003.xml</FilePath>
+        </UserSummary>
+        <UserSummary>
+            <UserId>USR004</UserId>
+            <Username>manager.hr</Username>
+            <Name>Sneha Kapoor</Name>
+            <Email>manager.hr@ems.local</Email>
+            <Role>Manager</Role>
+            <EmployeeId></EmployeeId>
+            <ManagerId>MGR002</ManagerId>
+            <Status>Active</Status>
+            <FilePath>Users/USR004.xml</FilePath>
+        </UserSummary>
+        <UserSummary>
+            <UserId>USR005</UserId>
+            <Username>rahul</Username>
+            <Name>Rahul Sharma</Name>
+            <Email>rahul@example.com</Email>
+            <Role>Employee</Role>
+            <EmployeeId>EMP001</EmployeeId>
+            <ManagerId>MGR001</ManagerId>
+            <Status>Active</Status>
+            <FilePath>Users/USR005.xml</FilePath>
+        </UserSummary>
+        <UserSummary>
+            <UserId>USR006</UserId>
+            <Username>priya</Username>
+            <Name>Priya Nair</Name>
+            <Email>priya@example.com</Email>
+            <Role>Employee</Role>
+            <EmployeeId>EMP002</EmployeeId>
+            <ManagerId>MGR002</ManagerId>
+            <Status>Active</Status>
+            <FilePath>Users/USR006.xml</FilePath>
+        </UserSummary>
+    </Users>
+</UsersIndex>

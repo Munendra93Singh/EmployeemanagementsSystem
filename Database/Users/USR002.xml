@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<User>
+    <UserId>USR002</UserId>
+    <Username>admin</Username>
+    <Name>Ananya Verma</Name>
+    <Email>admin@ems.local</Email>
+    <PasswordHash>$2b$10$AM7pUs1ra2qy7bgk0uxkJepJQwfUOBhCiYcgtZxATPTwQr99/Dc4y</PasswordHash>
+    <Role>Admin</Role>
+    <EmployeeId></EmployeeId>
+    <ManagerId></ManagerId>
+    <Status>Active</Status>
+    <EncryptedBiometricTemplate></EncryptedBiometricTemplate>
+    <CreatedAt>2026-12-16T16:42:25.242Z</CreatedAt>
+    <UpdatedAt>2026-12-16T16:42:25.242Z</UpdatedAt>
+    <LastLoginAt></LastLoginAt>
+</User>

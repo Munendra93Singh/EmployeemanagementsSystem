@@ -4,6 +4,8 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "server": "node backend/src/server.mjs",
+    "test:backend": "node --test backend/tests/*.test.mjs",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
@@ -31,9 +33,16 @@
     "@angular/platform-server": "^20.2.0",
     "@angular/router": "^20.2.0",
     "@angular/ssr": "^20.2.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
     "express": "^5.1.0",
+    "express-rate-limit": "^8.7.6",
+    "fast-xml-parser": "^5.12.1",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
+    "ws": "^8.23.3",
     "zone.js": "~0.15.0"
   },
   "devDependencies": {

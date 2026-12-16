@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ManagersIndex>
+    <UpdatedAt>2026-12-16T16:42:26.249Z</UpdatedAt>
+    <TotalCount>2</TotalCount>
+    <Managers>
+        <ManagerSummary>
+            <ManagerId>MGR001</ManagerId>
+            <UserId>USR003</UserId>
+            <Name>Rohan Kulkarni</Name>
+            <Email>manager.it@ems.local</Email>
+            <Phone>9876543210</Phone>
+            <Department>IT</Department>
+            <Designation>Engineering Manager</Designation>
+            <Status>Active</Status>
+            <TeamCount>1</TeamCount>
+            <FilePath>Managers/MGR001.xml</FilePath>
+        </ManagerSummary>
+        <ManagerSummary>
+            <ManagerId>MGR002</ManagerId>
+            <UserId>USR004</UserId>
+            <Name>Sneha Kapoor</Name>
+            <Email>manager.hr@ems.local</Email>
+            <Phone>9876543211</Phone>
+            <Department>HR</Department>
+            <Designation>HR Operations Manager</Designation>
+            <Status>Active</Status>
+            <TeamCount>0</TeamCount>
+            <FilePath>Managers/MGR002.xml</FilePath>
+        </ManagerSummary>
+    </Managers>
+</ManagersIndex>

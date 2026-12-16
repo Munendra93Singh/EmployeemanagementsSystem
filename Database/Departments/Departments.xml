@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Departments>
+    <UpdatedAt>2026-12-16T16:42:24.810Z</UpdatedAt>
+    <Department>
+        <DepartmentId>DEPT001</DepartmentId>
+        <Code>IT</Code>
+        <Name>Information Technology</Name>
+        <Status>Active</Status>
+        <HeadManagerId></HeadManagerId>
+        <CreatedAt>2026-12-16T16:42:24.810Z</CreatedAt>
+        <UpdatedAt>2026-12-16T16:42:24.810Z</UpdatedAt>
+    </Department>
+    <Department>
+        <DepartmentId>DEPT002</DepartmentId>
+        <Code>HR</Code>
+        <Name>Human Resources</Name>
+        <Status>Active</Status>
+        <HeadManagerId></HeadManagerId>
+        <CreatedAt>2026-12-16T16:42:24.810Z</CreatedAt>
+        <UpdatedAt>2026-12-16T16:42:24.810Z</UpdatedAt>
+    </Department>
+    <Department>
+        <DepartmentId>DEPT003</DepartmentId>
+        <Code>FIN</Code>
+        <Name>Finance &amp; Operations</Name>
+        <Status>Active</Status>
+        <HeadManagerId></HeadManagerId>
+        <CreatedAt>2026-12-16T16:42:24.810Z</CreatedAt>
+        <UpdatedAt>2026-12-16T16:42:24.810Z</UpdatedAt>
+    </Department>
+    <Department>
+        <DepartmentId>DEPT004</DepartmentId>
+        <Code>OPS</Code>
+        <Name>Office Operations</Name>
+        <Status>Active</Status>
+        <HeadManagerId></HeadManagerId>
+        <CreatedAt>2026-12-16T16:42:24.810Z</CreatedAt>
+        <UpdatedAt>2026-12-16T16:42:24.810Z</UpdatedAt>
+    </Department>
+</Departments>

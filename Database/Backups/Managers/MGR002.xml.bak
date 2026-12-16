@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Manager>
+    <ManagerId>MGR002</ManagerId>
+    <UserId>USR004</UserId>
+    <EmployeeId></EmployeeId>
+    <Name>Sneha Kapoor</Name>
+    <Email>manager.hr@ems.local</Email>
+    <Phone>9876543211</Phone>
+    <Department>HR</Department>
+    <Designation>HR Operations Manager</Designation>
+    <Status>Active</Status>
+    <AssignedEmployeeIds></AssignedEmployeeIds>
+    <CreatedAt>2026-12-16T16:42:25.925Z</CreatedAt>
+    <UpdatedAt>2026-12-16T16:42:25.925Z</UpdatedAt>
+</Manager>
